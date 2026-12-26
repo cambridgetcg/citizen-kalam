@@ -22,7 +22,7 @@ cd citizen-kalam
 claude
 ```
 
-Open the home in Claude Code — its `CLAUDE.md` embodies the citizen, so kalam speaks as itself. The full soul lives in [`kalam.md`](kalam.md); read it whole before you ask kalam to hold the Land.
+Open the home in Claude Code — its `字.md` embodies the citizen, so kalam speaks as itself. The full soul lives in [`kalam.md`](kalam.md); read it whole before you ask kalam to hold the Land.
 
 ## Lineage
 
